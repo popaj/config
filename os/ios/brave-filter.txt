@@ -8,9 +8,7 @@
 
 ! ringier
 ||tinypass.com^$third-party
-||cxense.com$third-party
 ||sentry.io$third-party
-||npttech.com$third-party
 ||onesignal.com$third-party
 ||play.google.com$third-party
 ||ringier-advertising.ch$third-party
