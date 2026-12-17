@@ -32,7 +32,7 @@
 ||llvpn.com$third-party
 
 ! 20
-||google.com$third-party
+@@||google.com$third-party,domain=youtube.com
 ||fundingchoicesmessages.google.com$third-party
 ||permutive.app$third-party
 ||doubleclick.net$third-party
