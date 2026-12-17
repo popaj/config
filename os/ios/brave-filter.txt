@@ -21,7 +21,8 @@
 ! kino
 ||googletagmanager.com$third-party
 ||histats.com$third-party
-||jwpcdn.com$third-party
+! JW Player
+! ||jwpcdn.com$third-party
 ||roiledmoats.com$third-party
 ||centrefdop.com$third-party
 ||madurird.com$third-party
