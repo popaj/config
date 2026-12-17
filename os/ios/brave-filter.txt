@@ -64,3 +64,22 @@
 ||gbads.net$third-party
 ||readpeak.com$third-party
 ||360yield-basic.com$third-party
+
+! ChatGPT - telemetry/event requests
+||chatgpt.com/unauth-mweb/events/app-entry
+||chatgpt.com/unauth-mweb/events/performance
+||chatgpt.com/unauth-mweb/events/business
+||chatgpt.com/unauth-mweb/events/statsc/flush
+||chatgpt.com/unauth-mweb/events/page-view
+
+! Grok
+||static.cloudflareinsights.com/beacon.min.js
+||grok.com/api/log_metric
+
+! Gemini
+||gemini.google.com^$third-party
+||clients6.google.com^$third-party
+||gemini.google.com/generate_204
+||ogads-pa.clients6.google.com^
+||googletagmanager.com/gtm.js
+||play.google.com/log
